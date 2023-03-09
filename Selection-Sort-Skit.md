@@ -9,7 +9,7 @@ Rohit: OMG! My pet turtles are here. But I have a problem! I need to sort them b
 Iris: Hmmm! I have an idea…Why don’t we use selection sort?
 Rohit: That’s a great idea Iris!
 
-**Don and Hetvi enter**
+*Don and Hetvi enter*
  
 Don: Guys! We are here to help. Sometimes selection sorting can be hard but we need to explain to you guys what it is first.
 Hetvi: Selection sort is really simple. It basically works by continuously selecting the smallest (or largest) turtle from this unsorted column of turtles and moving it to the sorted area. This will happen by selecting the smallest or largest element and swapping it with the first element of the unsorted portion. 
