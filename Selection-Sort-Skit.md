@@ -18,5 +18,7 @@ Don: This repeats until all the turtles are sorted by height. It’s important t
 Don and Hetvi help Iris and Rohit sort the turtles
 
 Rohit: omg all my turtle besties are sorted
+<br>
 *rohit pats them on head*
+<br>
 Iris: let's take a bereal and #selectionsortftw
